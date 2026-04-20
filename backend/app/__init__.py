@@ -1,0 +1,1 @@
+# RecruitMind backend application package.
